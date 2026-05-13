@@ -1,0 +1,248 @@
+<body data-bs-spy="scroll" data-bs-target=".navbar">
+
+    <!doctype html>
+    <html lang="en">
+
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Travel Agency</title>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/css/bootstrap.min.css">
+        <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@4.0/dist/fancybox.css">
+        <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+        <link rel="stylesheet" href="/css/style1.css">
+    </head>
+
+    <body data-bs-ride="carousel" data-bs-target=".navbar">
+
+        <!-- NAVBAR -->
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">
+                    <img class="logo" src="/images/logo.png" alt="">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">About us</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                Services
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Udhetime</a></li>
+                                <li><a class="dropdown-item" href="#">Guida</a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li><a class="dropdown-item" href="#">Else</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link">Contact us</a>
+                        </li>
+                    </ul>
+
+                </div>
+            </div>
+        </nav>
+
+
+        <div class="Home">
+            <div id="carouselExample" class="carousel slide">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="/images/background-0.jpg" class="d-block w-100" alt="...">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="/images/WEBI -23_8jpg.webp" class="d-block w-100" alt="...">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="/images/7408-34220310_medium_73395469_704163093438114_8180274001352851456_n.jpg"
+                            class="d-block w-100" alt="...">
+                    </div>
+
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExample"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+            <div class="centered">
+                <h1 class="font1">Travel Agency</h1>
+                <h2 class="font"><i>Udhëtoni. Zbuloni. Përjetoni Botën!</i></h2>
+            </div>
+        </div>
+
+        <br>
+        <br>
+
+
+
+        <br>
+
+        <div class="card-group">
+
+
+            <div class="card">
+                <img src="/images/exploring-urban-environment-scaled.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Exploring</h5>
+                    <p class="card-text">This is a wider card with supporting text below as a natural lead-in to
+                        additional content. This content is a little bit longer.</p>
+                    <p class="card-text"><small class="text-body-secondary">Last updated 3 mins ago</small></p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="/images/italy2.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Culture</h5>
+                    <p class="card-text">This card has supporting text below as a natural lead-in to additional
+                        content.
+                    </p>
+                    <p class="card-text"><small class="text-body-secondary">Last updated 3 mins ago</small></p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="/images/1609836088_buxhetiperudhetime.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">On budget</h5>
+                    <p class="card-text">This is a wider card with supporting text below as a natural lead-in to
+                        additional content. This card has even longer content than the first to show that equal
+                        height
+                        action.</p>
+                </div>
+            </div>
+        </div>
+
+        <br>
+        <br>
+
+
+        <div class="Container mt-4 ms-auto">
+            <h2>Na kontaktoni</h2>
+            <form id="contactForm">
+                <div class="form-group">
+                    <label>Emri:</label>
+                    <input type="text" class="form-control" id="name" required>
+                </div>
+                <div class="form-group">
+                    <label>Email:</label>
+                    <input type="email" class="form-control" id="email" required>
+                </div>
+                <div class="form-group">
+                    <label>Numri i Telefonit:</label>
+                    <input type="tel" class="form-control" id="phone" required>
+                </div>
+                <div class="form-group">
+                    <label>Destinacioni i Dëshiruar:</label>
+                    <input type="text" class="form-control" id="destination">
+                </div>
+                <div class="form-group">
+                    <label>Mesazhi:</label>
+                    <textarea class="form-control" id="message"></textarea>
+                </div>
+                <button type="button" onclick="submitForm()" class="btn btn-primary">Submit</button>
+            </form>
+            <div id="result" class="mt-4"></div>
+        </div>
+
+        <script>
+            function submitForm() {
+                const name = document.getElementById('name').value;
+                const email = document.getElementById('email').value;
+                const phone = document.getElementById('phone').value;
+                const destination = document.getElementById('destination').value;
+                const message = document.getElementById('message').value;
+
+                document.getElementById('result').innerHTML = `
+                <h4>Informacioni i Plotësuar:</h4>
+                <p><strong>Emri:</strong> ${name}</p>
+                <p><strong>Email:</strong> ${email}</p>
+                <p><strong>Numri i Telefonit:</strong> ${phone}</p>
+                <p><strong>Destinacioni i Dëshiruar:</strong> ${destination}</p>
+                <p><strong>Mesazhi:</strong> ${message}</p>
+            `;
+            }
+        </script>
+
+        <!-- FOOTER -->
+        <footer class="bg-dark text-white pt-4">
+            <div class="container">
+                <div class="row">
+                    <!-- Rreth Nesh -->
+                    <div class="col-md-3 mb-3">
+                        <h5>Rreth Nesh</h5>
+                        <p>Jemi një agjensi udhëtimesh që ofron eksperienca të paharrueshme dhe destinacione unike
+                            për
+                            çdo
+                            klient. Ekipi ynë është i përkushtuar për të bërë udhëtimin tuaj të paharrueshëm.</p>
+                    </div>
+
+                    <!-- Kontaktet -->
+                    <div class="col-md-3 mb-3">
+                        <h5>Kontaktet</h5>
+                        <ul class="list-unstyled">
+                            <li><i class="fas fa-map-marker-alt"></i> Adresa: Bulevardi i Pavarësisë, Tiranë</li>
+                            <li><i class="fas fa-phone-alt"></i> Tel: +355 123 456 789</li>
+                            <li><i class="fas fa-envelope"></i> Email: info@agjensiudhetimesh.com</li>
+                        </ul>
+                    </div>
+
+                    <!-- Shërbimet -->
+                    <div class="col-md-3 mb-3">
+                        <h5>Shërbimet</h5>
+                        <ul class="list-unstyled">
+                            <li>Rezervime Hoteli</li>
+                            <li>Guidë Turistike</li>
+                            <li>Paketa Udhëtimesh</li>
+                            <li>Udhëtime Grupore</li>
+                        </ul>
+                    </div>
+
+                    <!-- Rrjetet Sociale -->
+                    <div class="col-md-3 mb-3">
+                        <h5>Na Ndiqni</h5>
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <hr class="bg-light">
+                <div class="row">
+                    <div class="col text-center">
+                        <p>&copy; 2024 Agjensia e Udhëtimeve. Të gjitha të drejtat janë të rezervuara.</p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+
+
+
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@4.0/dist/fancybox.umd.js"></script>
+        <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+        <script src="./assets/js/main.js"></script>
+    </body>
+
+    </html>

@@ -1,0 +1,148 @@
+:root {
+    --c-dark: #212529;
+    --c-brand: #6390f3;
+    --c-brand-light: #4b4c50;
+    --c-brand-rgb: 78, 87, 212;
+    --c-body: #727272;
+    --font-base: "Monoscript", sans-serif;
+    --box-shadow: 0px 15px 25px rgba(0, 0, 0, 0.08);
+    --transition: all 0.5s ease;
+}
+
+
+.logo {
+    max-width: auto;
+    height: 180px;
+}
+
+body {
+    font-family: var(--font-base);
+    line-height: 1.7;
+    color: var(--c-body);
+    max-width: 1400px;
+    margin: auto;
+    box-shadow: var(--box-shadow);
+
+}
+
+h5 {
+    color: var(--c-brand);
+}
+
+.card {
+
+    padding: 5px;
+}
+
+
+h3,
+h4,
+h6 {
+    font-weight: 600;
+    color: var(--c-dark);
+}
+
+a {
+    text-decoration: none;
+    color: var(--c-brand);
+    transition: var(--transition);
+
+
+}
+
+a:hover {
+    background-color: var(--c-brand);
+    border-radius: 10px;
+    color: white;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.section-padding {
+    padding-top: 140px;
+    padding-bottom: 140px;
+}
+
+.theme-shadow {
+    box-shadow: var(--box-shadow);
+}
+
+
+
+/* NAVBAR */
+.navbar {
+    box-shadow: var(--box-shadow);
+}
+
+.navbar-nav .nav-link {
+    font-weight: 500;
+    color: var(--c-dark);
+    font-size: 1.3em;
+}
+
+
+
+
+.btn {
+    font-weight: 600;
+    font-size: 14px;
+    text-transform: uppercase;
+    border-radius: 0;
+    padding: 10px 24px;
+}
+
+.btn-brand {
+    background-color: var(--c-brand);
+    border-color: var(--c-brand);
+    color: white;
+}
+
+.btn-brand:hover {
+    background-color: var(--c-brand-light);
+    border-color: var(--c-brand-light);
+    color: white;
+}
+
+
+footer {
+    padding-top: 120px;
+
+}
+
+.footer-top {
+    padding-bottom: 40px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-bottom {
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+.Home {
+    position: relative;
+    text-align: center;
+    color: white;
+}
+
+/* Centered text */
+.centered {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.font1 {
+    font-size: 4em;
+    color: white;
+}
+
+.font {
+    font-size: 2.7em;
+    color: white;
+}
